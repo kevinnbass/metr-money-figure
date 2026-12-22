@@ -203,7 +203,7 @@ Forbidden here: nmcli, resolvectl, protonvpn, sudo, systemctl, ip, iptables, nft
 - Form 4506-A to the IRS: Form 5227 for the Dustin A Moskovitz Remainder Interest Trust; Form 1024-A for any c4.
 - CA SOS bizfile: Statements of Information for Coefficient Giving LLC, Coefficient Giving Policy Fund, Outlier Projects Fund, The Train Family Foundation (API returned 429).
 - Cal-Access lobbying employers for METR, Redwood, Coefficient entities, Encode, CAIS AF, ARI (Incapsula-blocked).
-- lda.senate.gov registrant search "Coefficient" (API 429); Q3 2026 LD-2s after Oct 20.
+- lda.gov registrant search "Coefficient" (API 429); Q3 2026 LD-2s after Oct 20.
 - FEC: fec.gov individual contributions "Farhi, David", 2025–2026; Guardrails Alliance / Leading the Future committees.
 - LinkedIn (login): Farhi (Experience end date), Benton, Engels, Hasbrouck, Constellation "People".
 - NYT Sep 3 2026 (Anthropic cap table: Menlo/Lightspeed/Iconiq "1 to 2 percent"), Bloomberg Sep 12/14, FT, The Information, WSJ Jun 20 (Jane Street): subscriptions or archive.ph.
